@@ -1,12 +1,10 @@
-# Wiki
-
 Welcome to the MaaFramework.Binding.CSharp wiki!
 
 The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssistantArknights/MaaFramework/tree/v1.4.0).
 
-## Overview of Wrapper and Api
+# Overview of Wrapper and Api
 
-### Enums
+## Enums
 
 - Tip: If the name of an Enum ends in the ***plural***, it means that the Enum, with **Flags**Attribute, can contain more than one kind of information through **"bitwise OR"** operation.
 
@@ -23,7 +21,7 @@ The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssist
 | ThriftControllerType | MaaThriftControllerTypeEnum |
 | Win32ControllerTypes | MaaWin32ControllerTypeEnum |
 
-### MaaJob : IMaaJob
+## MaaJob : IMaaJob
 
 | Wrapper | Native API |
 | --- | --- |
@@ -31,7 +29,7 @@ The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssist
 | IMaaJob.Wait() | MaaControllerWait <br> MaaResourceWait <br> MaaWaitTask |
 | IMaaJob.SetParam() | MaaSetTaskParam |
 
-### MaaController : IMaaController
+## MaaController : IMaaController
 
 | Wrapper | Native API |
 | --- | --- |
@@ -62,7 +60,7 @@ The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssist
 | IMaaDisposableHandle.Handle | *The MaaControllerHandle.* |
 | IMaaDisposableHandle.SetHandleAsInvalid() | *Marks a handle as no longer used.* |
 
-### MaaInstance : IMaaInstance
+## MaaInstance : IMaaInstance
 
 | Wrapper | Native API |
 | --- | --- |
@@ -86,7 +84,7 @@ The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssist
 | IMaaDisposableHandle.Handle | *The MaaInstanceHandle.* |
 | IMaaDisposableHandle.SetHandleAsInvalid() | *Marks a handle as no longer used.* |
 
-### MaaResource : IMaaResource
+## MaaResource : IMaaResource
 
 | Wrapper | Native API |
 | --- | --- |
@@ -105,7 +103,7 @@ The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssist
 | IMaaDisposableHandle.Handle | *The MaaResourceHandle.* |
 | IMaaDisposableHandle.SetHandleAsInvalid() | *Marks a handle as no longer used.* |
 
-### MaaSyncContext : IMaaSyncContext
+## MaaSyncContext : IMaaSyncContext
 
 | Wrapper | Native API |
 | --- | --- |
@@ -123,7 +121,7 @@ The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssist
 | IMaaSyncContext.Screencap() | MaaSyncContextScreencap |
 | IMaaSyncContext.GetTaskResult() | MaaSyncContextGetTaskResult |
 
-### Buffers.MaaStringBuffer : Buffers.IMaaStringBuffer
+## Buffers.MaaStringBuffer : Buffers.IMaaStringBuffer
 
 | Wrapper | Native API |
 | --- | --- |
@@ -139,7 +137,7 @@ The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssist
 | IMaaDisposableHandle.Handle | *The MaaStringBufferHandle.* |
 | IMaaDisposableHandle.SetHandleAsInvalid() | *Marks a handle as no longer used.* |
 
-### Buffers.MaaImageBuffer : Buffers.IMaaImageBuffer
+## Buffers.MaaImageBuffer : Buffers.IMaaImageBuffer
 
 | Wrapper | Native API |
 | --- | --- |
@@ -161,7 +159,7 @@ The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssist
 | MaaImageBuffer.GetRawData() | MaaGetImageRawData |
 | MaaImageBuffer.SetRawData() | MaaSetImageRawData |
 
-### Buffers.MaaRectBuffer : Buffers.IMaaRectBuffer
+## Buffers.MaaRectBuffer : Buffers.IMaaRectBuffer
 
 | Wrapper | Native API |
 | --- | --- |
@@ -177,7 +175,7 @@ The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssist
 | IMaaDisposableHandle.Handle | *The MaaRectHandle.* |
 | IMaaDisposableHandle.SetHandleAsInvalid() | *Marks a handle as no longer used.* |
 
-### MaaRpc
+## MaaRpc
 
 | Wrapper | Native API |
 | --- | --- |
@@ -185,7 +183,7 @@ The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssist
 | MaaRpc.Stop() | MaaRpcStop |
 | MaaRpc.Wait() | MaaRpcWait |
 
-### MaaToolkit : IMaaToolkit
+## MaaToolkit : IMaaToolkit
 
 | Wrapper | Native API |
 | --- | --- |
@@ -207,7 +205,7 @@ The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssist
 | MaaToolKit.RegisterCustomActionExecutor() | MaaToolKitRegisterCustomActionExecutor |
 | MaaToolKit.UnregisterCustomActionExecutor() | MaaToolKitUnregisterCustomActionExecutor |
 
-### MaaUtility : IMaaUtility
+## MaaUtility : IMaaUtility
 
 | Wrapper | Native API |
 | --- | --- |
