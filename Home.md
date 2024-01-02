@@ -189,27 +189,27 @@ The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssist
 | --- | --- |
 | IMaaToolkit.Init() | MaaToolKitInit |
 | IMaaToolkit.Uninit() | MaaToolKitUninit |
-| IMaaToolKit.Find() | *The DeviceInfo Array.* |
-| MaaToolKit.FindDevice() | MaaToolKitFindDevice <br> MaaToolKitFindDeviceWithAdb |
-| MaaToolKit.GetDeviceName() | MaaToolKitGetDeviceName |
-| MaaToolKit.GetDeviceAdbPath() | MaaToolKitGetDeviceAdbPath |
-| MaaToolKit.GetDeviceAdbSerial() | MaaToolKitGetDeviceAdbSerial |
-| MaaToolKit.GetDeviceAdbControllerTypes() | MaaToolKitGetDeviceAdbControllerType |
-| MaaToolKit.GetDeviceAdbConfig() | MaaToolKitGetDeviceAdbConfig |
-| MaaToolKit.FindWindow() | MaaToolKitFindWindow |
-| MaaToolKit.SearchWindow() | MaaToolKitSearchWindow |
-| MaaToolKit.GetWindow() | MaaToolKitGetWindow |
-| MaaToolKit.GetCursorWindow() | MaaToolKitGetCursorWindow |
-| MaaToolKit.RegisterCustomRecognizerExecutor() | MaaToolKitRegisterCustomRecognizerExecutor |
-| MaaToolKit.UnregisterCustomRecognizerExecutor() | MaaToolKitUnregisterCustomRecognizerExecutor |
-| MaaToolKit.RegisterCustomActionExecutor() | MaaToolKitRegisterCustomActionExecutor |
-| MaaToolKit.UnregisterCustomActionExecutor() | MaaToolKitUnregisterCustomActionExecutor |
+| IMaaToolkit.Find() | *The DeviceInfo Array.* |
+| MaaToolkit.FindDevice() | MaaToolKitFindDevice <br> MaaToolKitFindDeviceWithAdb |
+| MaaToolkit.GetDeviceName() | MaaToolKitGetDeviceName |
+| MaaToolkit.GetDeviceAdbPath() | MaaToolKitGetDeviceAdbPath |
+| MaaToolkit.GetDeviceAdbSerial() | MaaToolKitGetDeviceAdbSerial |
+| MaaToolkit.GetDeviceAdbControllerTypes() | MaaToolKitGetDeviceAdbControllerType |
+| MaaToolkit.GetDeviceAdbConfig() | MaaToolKitGetDeviceAdbConfig |
+| MaaToolkit.FindWindow() | MaaToolKitFindWindow |
+| MaaToolkit.SearchWindow() | MaaToolKitSearchWindow |
+| MaaToolkit.GetWindow() | MaaToolKitGetWindow |
+| MaaToolkit.GetCursorWindow() | MaaToolKitGetCursorWindow |
+| MaaToolkit.RegisterCustomRecognizerExecutor() | MaaToolKitRegisterCustomRecognizerExecutor |
+| MaaToolkit.UnregisterCustomRecognizerExecutor() | MaaToolKitUnregisterCustomRecognizerExecutor |
+| MaaToolkit.RegisterCustomActionExecutor() | MaaToolKitRegisterCustomActionExecutor |
+| MaaToolkit.UnregisterCustomActionExecutor() | MaaToolKitUnregisterCustomActionExecutor |
 
 ## MaaUtility : IMaaUtility
 
-| Wrapper | Native API |
-| --- | --- |
-| IMaaUtility.Version | MaaVersion |
-| IMaaOption.SetOption() | MaaSetGlobalOption |
-| MaaUtilityGrpc.RegisterCallback() | acquire_id <br> register_callback |
-| MaaUtilityGrpc.UnregisterCallback() | unregister_callback |
+| Wrapper | Native API | Grpc API |
+| --- | --- | --- |
+| IMaaUtility.Version | MaaVersion | - |
+| IMaaOption.SetOption() | MaaSetGlobalOption | - |
+| MaaUtilityGrpc.RegisterCallback() | - | acquire_id <br> register_callback |
+| MaaUtilityGrpc.UnregisterCallback() | - | unregister_callback |
