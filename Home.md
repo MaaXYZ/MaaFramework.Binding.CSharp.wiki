@@ -6,7 +6,8 @@ The current api version of MaaFramework is [v1.4.0](https://github.com/MaaAssist
 
 ## Enums
 
-- Tip: If the name of an Enum ends in the ***plural***, it means that the Enum, with **Flags**Attribute, can contain more than one kind of information through **"bitwise OR"** operation.
+> [!TIP]
+> If the name of an Enum ends in the ***plural***, it means that the Enum, with **Flags**Attribute, can contain more than one kind of information through **"bitwise OR"** operation.
 
 | Wrapper | MaaDef |
 | --- | --- |
